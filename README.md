@@ -1,2 +1,2 @@
-# CARAVAN-INSURANCE-PREDICTION
-to accurately predict a customer’s propensity to purchase caravan insurance, aiming to improve the efficiency and cost-effectiveness of marketing strategies.
+# Stacked-Generalization-for-Insurance-Purchase-Prediction
+: Developed a stacked model with Random Forest, XGBoost, and Neural Network as base models and Logistic Regression as the meta-model to predict caravan insurance purchases, addressing a 5-6% class imbalance with SMOTE and class weighting to improve accuracy.
